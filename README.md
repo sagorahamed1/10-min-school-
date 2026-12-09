@@ -8,7 +8,7 @@ Retry snackbar. English and Bangla, light and dark.
 
 ```bash
 flutter pub get
-dart run build_runner build -d   # generated files are not committed
+dart run build_runner build -d   # only needed after changing models or providers (generated files are committed)
 flutter run
 flutter test
 ```
