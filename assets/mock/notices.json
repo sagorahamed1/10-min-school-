@@ -1,0 +1,128 @@
+{
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে।",
+      "published_at": "09:45:00",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে।",
+      "published_at": "11:59:59",
+      "is_read": true
+    },
+    {
+      "id": "n_003",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "16:00:01",
+      "is_read": false
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "17:30:00",
+      "is_read": true,
+      "link": "https://example.com/app-update"
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন পাওয়া যাচ্ছে।",
+      "published_at": "19:00:00",
+      "is_read": true,
+      "link": "https://example.com/recordings/english-12"
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Result published",
+      "title_bn": "ফলাফল প্রকাশিত হয়েছে",
+      "body_en": "Model Test 1 results are out. Check your score on the results page.",
+      "body_bn": "মডেল টেস্ট ১-এর ফলাফল প্রকাশিত হয়েছে। ফলাফল পাতায় আপনার স্কোর দেখুন।",
+      "published_at": "08:15:00",
+      "is_read": false,
+      "link": "https://example.com/results/mt1"
+    },
+    {
+      "id": "n_007",
+      "category": "classes",
+      "title_en": "New Physics batch",
+      "title_bn": "নতুন পদার্থবিজ্ঞান ব্যাচ",
+      "body_en": "A new Physics revision batch starts next Saturday. Seats are limited.",
+      "body_bn": "আগামী শনিবার থেকে নতুন পদার্থবিজ্ঞান রিভিশন ব্যাচ শুরু হচ্ছে। আসন সীমিত।",
+      "published_at": "10:20:00",
+      "is_read": false
+    },
+    {
+      "id": "n_008",
+      "category": "general",
+      "title_en": "Library hours changed",
+      "title_bn": "লাইব্রেরির সময় পরিবর্তন",
+      "body_en": "The study library is now open from 9 AM to 8 PM on weekdays.",
+      "body_bn": "স্টাডি লাইব্রেরি এখন কর্মদিবসে সকাল ৯টা থেকে রাত ৮টা পর্যন্ত খোলা থাকবে।",
+      "published_at": "12:40:00",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Admit card download",
+      "title_bn": "প্রবেশপত্র ডাউনলোড",
+      "body_en": "Download your admit card before Thursday. Bring a printed copy.",
+      "body_bn": "বৃহস্পতিবারের আগে প্রবেশপত্র ডাউনলোড করুন। একটি প্রিন্ট কপি সঙ্গে আনুন।",
+      "published_at": "13:05:00",
+      "is_read": false,
+      "link": "https://example.com/admit-card"
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Scholarship applications open",
+      "title_bn": "বৃত্তির আবেদন শুরু",
+      "body_en": "Applications for the merit scholarship are open until the end of the month.",
+      "body_bn": "মেধাবৃত্তির আবেদন মাসের শেষ পর্যন্ত খোলা আছে।",
+      "published_at": "14:30:00",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "classes",
+      "title_en": "Doubt-solving session",
+      "title_bn": "সন্দেহ নিরসন সেশন",
+      "body_en": "Join the doubt-solving session on Friday at 7 PM. Bring your questions.",
+      "body_bn": "শুক্রবার রাত ৭টায় সন্দেহ নিরসন সেশনে যোগ দিন। আপনার প্রশ্ন নিয়ে আসুন।",
+      "published_at": "15:10:00",
+      "is_read": false
+    },
+    {
+      "id": "n_012",
+      "category": "exams",
+      "title_en": "Syllabus update",
+      "title_bn": "সিলেবাস হালনাগাদ",
+      "body_en": "Chapter 7 has been removed from the Biology model test syllabus.",
+      "body_bn": "জীববিজ্ঞান মডেল টেস্টের সিলেবাস থেকে অধ্যায় ৭ বাদ দেওয়া হয়েছে।",
+      "published_at": "18:45:00",
+      "is_read": true
+    }
+  ]
+}
